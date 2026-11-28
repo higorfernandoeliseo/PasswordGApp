@@ -103,7 +103,6 @@ div.medidor-forca-senha {
 
 div.medidor-forca-senha div#barraForca {
     height: 100%; 
-    transition: 0.3s;
 }
 
 div#app-container div.modo-seletor {
@@ -239,8 +238,8 @@ div.length-control span#length-value-phrase {
     appearance: none;
     width: 15px;
     height: 15px;
-    background: #FFF;
-    border: 2px solid #64748b;
+    background: #175ABD;
+    border: 2px solid #175ABD;
     border-radius: 50%;
     cursor: pointer;
     margin-top: -6px;
