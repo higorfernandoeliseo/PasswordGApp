@@ -18,7 +18,7 @@
 ## - 2026-11-26
 
 ### Changed
-- Alterado a função reponsável por gerar as senhas Aleatórias impedindo que nunca falhe a seleção dos caracteres aleatórios.
+- Alterado a função responsável por gerar as senhas Aleatórias impedindo que nunca falhe a seleção dos caracteres aleatórios.
 
 ### Fixed
 - Corrigido a configuração no neutralino.config.json que tornava o executável gerado inchado com 22 MB para 1 MB.
@@ -37,7 +37,7 @@
 - Alteração no número da porta usada pelo neutralino.js de 5000 para 0 que possibilita execução sem erros.
 
 ### Fixed
-- Corrigido o problema que fazia a variável que somava os intervalos dos caracteres com os valores antigos em vez de recomeçar do zero.
+- Corrigido o problema que fazia a variável que somava os intervalos dos caracteres aumentar com os valores antigos em vez de recomeçar do zero.
 
 ## 1.1.5 - 2026-07-02
 - Lançamento da primeira versão estável
