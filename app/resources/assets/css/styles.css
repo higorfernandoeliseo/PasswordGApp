@@ -314,6 +314,11 @@ div#app-container button#btnGerar i {
     margin: 0px 3px;
 }
 
+div#app-container header button:active,
+div#app-container button#btnGerar:active {
+    background-color: #0b3574;
+}
+
 div#app-container div#aboutapp {
     margin: 8px 0;
     display: flex;
