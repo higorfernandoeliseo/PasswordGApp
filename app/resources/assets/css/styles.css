@@ -72,6 +72,14 @@ div#app-container header input {
     border-radius: 5px;
     outline: none;
     padding: 6px 10px;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+div#app-container header input:focus {
+    text-overflow: clip;
 }
 
 div#app-container header button {
