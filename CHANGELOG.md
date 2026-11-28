@@ -4,12 +4,15 @@
 [Unreleased]
 
 ## - 2026-11-28?
+
 ### Changed
 - Modernização da interface de modo melhorar a usabilidade e coesão na identidade visual do aplicativo.
 - Limite ajustados para no minimo 20 caracteres no modo aleatório e 5 palavras no modo senha-frase.
 - Medidor de força com exibição mais clara e completa sobre a entropia de força da senha gerada. (`Muito Forte (209 bits)`).
 - Campo de senha com fonte monoespaçada de forma melhor visualização de senhas longas e senha-frases.
 - Acescentado o número da versão do aplicativo no rodapé ao lado dos Direitos autorais..
+
+## - 2026-11-27
 
 ### Added
 - Adicionado um botão da opção de gerar senhas PIN na interface e finalização da classe gerarPin() no codigo principal.
