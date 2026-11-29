@@ -1,9 +1,7 @@
 # Changelog
 
 
-[Unreleased]
-
-## - 2026-11-28?
+## [1.2.0] - 2026-11-28
 
 ### Changed
 - Modernização da interface de modo melhorar a usabilidade e coesão na identidade visual do aplicativo.
