@@ -31,19 +31,23 @@ let idiomaAtualcache = 'en';
 let modo = "random";
 let intervalPasswd = 0;
 
-const versionNum = { MAJOR: 1, MINOR: 1, PATCH: 6};
+const versionNum = { MAJOR: 1, MINOR: 2, PATCH: 0};
 
 function onWindowClose() {
+    Neutralino.window.hide();
     Neutralino.app.exit();
 }
 
 // Initialize Neutralino
 Neutralino.init();
 
-Neutralino.window.setIcon('resources/icons/appIcon.png');
-
 // Register event listeners
 Neutralino.events.on("windowClose", onWindowClose);
+
+Neutralino.events.on("ready", () => {
+    Neutralino.window.setIcon('resources/icons/appIcon.png');
+});
+
 
 function sortearIndice(max) {
 
@@ -415,7 +419,7 @@ btnRdnPassword.addEventListener('click', () => alternarModo('random', btnRdnPass
 btnPinPassword.addEventListener('click', () => alternarModo('pin', btnPinPassword, divPinControl));
 btnPhasePassword.addEventListener('click', () => alternarModo('phasepass', btnPhasePassword, divPhaseControl));
 
-nameappVer.innerHTML = `Versão ${versionNum.MAJOR}.${versionNum.MINOR}.${versionNum.PATCH}-beta - &copy; ${dateNow.getFullYear()} ferlOps Tecnologia.`;
+nameappVer.innerHTML = `Versão ${versionNum.MAJOR}.${versionNum.MINOR}.${versionNum.PATCH} - &copy; ${dateNow.getFullYear()} ferlOps Tecnologia.`;
 
 aboutappText.appendChild(nameappVer);
 

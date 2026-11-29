@@ -3,7 +3,7 @@
   "applicationId": "com.ferlops.passwordgenerator",
   "applicationName": "ferlOps PasswordG Generator",
   "descrption": "ferlOps PasswordG Generator",
-  "version": "1.1.6-beta",
+  "version": "1.2.0",
   "author": "ferlOps Tecnologia.",
   "copyright": "Copyright (c) 2026 ferlOps Tecnologia.",
   "defaultMode": "window",
@@ -53,7 +53,7 @@
       "maximize": false,
       "hidden": false,
       "resizable": false,
-      "exitProcessOnClose": false
+      "exitProcessOnClose": true
     },
     "browser": {
       "globalVariables": {
@@ -84,8 +84,8 @@
     "resourcesPath": "/resources/",
     "extensionsPath": "/extensions/",
     "clientLibrary": "/resources/assets/js/neutralino.js",
-    "binaryVersion": "6.8.0",
-    "clientVersion": "6.8.0",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0",
     "nativeMethods": [
       "window.setIcon"
     ]
