@@ -9,5 +9,8 @@ jobs:
         with:
           node-version: '24'
       - run: npm install -g @neutralinojs/neu
-      - run: neu update
-      - run: neu build
+      - name: Atualizar e compilar Neutralino
+        working-directory: ./app
+        run: |
+          neu update
+          neu build
