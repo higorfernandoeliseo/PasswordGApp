@@ -1,7 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
   "applicationId": "com.ferlops.passwordgenerator",
-  "version": "1.0.0",
+  "applicationName": "ferlOps PasswordG Generator",
+  "descrption": "ferlOps PasswordG Generator",
+  "version": "1.2.0",
+  "author": "ferlOps Tecnologia.",
+  "copyright": "Copyright (c) 2026 ferlOps Tecnologia.",
   "defaultMode": "window",
   "port": 0,
   "documentRoot": "/resources/",
@@ -35,21 +39,21 @@
   },
   "modes": {
     "window": {
-      "title": "FerlOps | Password Generator",
+      "title": "ferlOps PasswordG Generator",
       "width": 420,
-      "height": 620,
+      "height": 656,
       "minWidth": 440,
-      "minHeight": 620,
+      "minHeight": 656,
       "center": true,
       "fullScreen": false,
       "alwaysOnTop": false,
       "icon": "resources/icons/appIcon.png",
-      "enableInspector": true,
+      "enableInspector": false,
       "borderless": false,
       "maximize": false,
       "hidden": false,
       "resizable": false,
-      "exitProcessOnClose": false
+      "exitProcessOnClose": true
     },
     "browser": {
       "globalVariables": {
@@ -80,8 +84,8 @@
     "resourcesPath": "/resources/",
     "extensionsPath": "/extensions/",
     "clientLibrary": "/resources/assets/js/neutralino.js",
-    "binaryVersion": "6.8.0",
-    "clientVersion": "6.8.0",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0",
     "nativeMethods": [
       "window.setIcon"
     ]

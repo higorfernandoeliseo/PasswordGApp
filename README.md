@@ -68,6 +68,7 @@ passwordGApp
                        │           └── lucide.woff2
                        │     
                        ├── db/
+                       |    ├── dicionario_ptbr.json                    # Lista de palavras para geração de passphrases em português
                        │    └── dicionario.json                         # Lista de palavras para geração de passphrases
                        ├── images/
                        │     └── logo-top-banner.webp
