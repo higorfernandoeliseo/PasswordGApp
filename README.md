@@ -8,6 +8,8 @@ Gerador de senhas e passphrases seguro, leve e 100% client-side construído com 
 - **Modo Passphrase:** geração de frases-senha baseadas em lista de palavras (`dicionario.json`).
 - **100% offline e client-side:**  nenhuma senha é salva, registrada em log ou enviada pela rede.
 - **Cópia rápida com limpeza automática:** copia para a área de transferência e limpa automaticamente após alguns segundos.
+- **Adição de gerar senhas PIN:** Adicionado a opção de geração de senhas PIN seguras.
+- **Senha-frase em português:** Agora é possível geração de Senhas-frase seguras com palavras em português .
 
 ## Como Usar
 
