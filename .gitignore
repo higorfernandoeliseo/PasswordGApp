@@ -1,6 +1,0 @@
-.gitignore
-app/bin
-app/dist
-app/.tmp
-app/neutralinojs.log
-app/dist
