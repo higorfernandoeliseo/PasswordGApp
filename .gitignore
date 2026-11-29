@@ -1,3 +1,4 @@
 app/bin
+app/dist
 app/.tmp
 app/neutralinojs.log
