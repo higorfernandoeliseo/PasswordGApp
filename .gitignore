@@ -1,3 +1,4 @@
+.gitignore
 app/bin
 app/dist
 app/.tmp
